@@ -1,0 +1,9 @@
+N=10  #{m_n<p_n}=2  #{m_n=p_n}=8  frac_less=0.200000
+N=100  #{m_n<p_n}=15  #{m_n=p_n}=85  frac_less=0.150000
+N=1000  #{m_n<p_n}=227  #{m_n=p_n}=773  frac_less=0.227000
+N=10000  #{m_n<p_n}=2696  #{m_n=p_n}=7304  frac_less=0.269600
+N=100000  #{m_n<p_n}=30525  #{m_n=p_n}=69475  frac_less=0.305250
+N=1000000  #{m_n<p_n}=339389  #{m_n=p_n}=660611  frac_less=0.339389
+N=10000000  #{m_n<p_n}=3645924  #{m_n=p_n}=6354076  frac_less=0.364592
+Pmax=1819109239 at n=7050811 (k=258)
+primes p<=10000001 that are m_n for exactly one n: 90420 (single n = p-1 in 90420 cases)

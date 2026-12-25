@@ -1,0 +1,1 @@
+sha256 of the full file data1e7.txt (lines 'n m_n p_n', n=1..10^7, produced by: ./e456b 10000000 data1e7.txt; 43 s on 4 cores, ~8 GB RAM) = 3dc548c3aec117d5e0bb5f47c01eaffc9c428c240889c4edccfb92e2c4e192a6
